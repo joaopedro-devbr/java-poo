@@ -1,7 +1,7 @@
 # 🐙 Git e GitHub
 
 Anotações e práticas sobre controlo de versões com Git e integração com o GitHub.
-
+ 
 ## 📌 Comandos Principais
 * `git init` - Inicializa um repositório local.
 * `git status` - Exibe o estado dos ficheiros (working tree / staging area).
