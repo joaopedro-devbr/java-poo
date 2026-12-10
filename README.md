@@ -12,7 +12,7 @@ Repositório dedicado aos estudos de Programação Orientada a Objetos em Java.
 
 --- 
  
-## 📁 Estrutura do Repositório
+## 📁 Estrutura do Repositório 
 
 ```text
 java-poo/
