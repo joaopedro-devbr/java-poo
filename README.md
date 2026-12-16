@@ -9,7 +9,7 @@ Repositório dedicado aos estudos de Programação Orientada a Objetos em Java.
 - Compreender e aplicar os pilares da POO (Abstração, Encapsulamento, Herança e Polimorfismo).
 - Organizar projetos em camadas utilizando boas práticas (`entities`, `application`, `enums`, `exceptions`, etc.).
 - Dominar conceitos essenciais da linguagem: coleções, manipulação de datas, tratamento de exceções, I/O de ficheiros e Generics.
-
+  
 --- 
  
 ## 📁 Estrutura do Repositório 
